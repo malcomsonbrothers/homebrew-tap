@@ -1,15 +1,15 @@
 class YtTranscript < Formula
   desc "Download YouTube audio and transcribe it with Together AI or a local runtime"
   homepage "https://github.com/malcomsonbrothers/yt-transcript"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/malcomsonbrothers/yt-transcript/releases/download/v#{version}/yt-transcript-v#{version}-macos-arm64.tar.gz"
-    sha256 "bbf304fd2ea689c0d11963b3cfb702b214cf15dfa19ce5c7550e595d2220dfb1"
+    sha256 "90392789ad6dd4a7578fe1972fa32abcc26227a64f5e48b4586b38ca5fdef917"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/malcomsonbrothers/yt-transcript/releases/download/v#{version}/yt-transcript-v#{version}-linux-x86_64.tar.gz"
-    sha256 "3dbae2761ca64f765ea44d8ad05f0dc358fd0e7594b6e06899a169e74c8b110f"
+    sha256 "1fc4160d67810fa2ddfbfd41eb1ad2985a2d5446a8acfb54b9fbd631263232ea"
   end
 
   head "https://github.com/malcomsonbrothers/yt-transcript.git", branch: "master"
